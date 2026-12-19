@@ -1,6 +1,6 @@
 {
   "name": "interscribe",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Documentation quality toolkit — enforces CLAUDE.md/AGENTS.md boundaries, applies progressive disclosure, deduplicates across doc hierarchy.",
   "license": "MIT",
   "keywords": [
